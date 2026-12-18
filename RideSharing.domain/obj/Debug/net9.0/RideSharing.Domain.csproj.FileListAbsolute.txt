@@ -1,0 +1,12 @@
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\obj\Debug\net9.0\RideSharing.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\obj\Debug\net9.0\RideSharing.Domain.AssemblyInfoInputs.cache
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\obj\Debug\net9.0\RideSharing.Domain.AssemblyInfo.cs
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\obj\Debug\net9.0\RideSharing.Domain.csproj.CoreCompileInputs.cache
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\bin\Debug\net9.0\RideSharing.Domain.deps.json
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\bin\Debug\net9.0\RideSharing.Domain.dll
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\bin\Debug\net9.0\RideSharing.Domain.pdb
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\obj\Debug\net9.0\RideSharing.Domain.sourcelink.json
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\obj\Debug\net9.0\RideSharing.Domain.dll
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\obj\Debug\net9.0\refint\RideSharing.Domain.dll
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\obj\Debug\net9.0\RideSharing.Domain.pdb
+C:\Users\emirc\OneDrive\Desktop\ride sharing system\Assignment-15-Ride-Sharing-and-Driver-Allocation-System-Stage-1\RideSharing.Domain\obj\Debug\net9.0\ref\RideSharing.Domain.dll
